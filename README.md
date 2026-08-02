@@ -45,7 +45,7 @@ A lightweight, automated web assistant that helps independent developers and stu
 3. **Configure Environment Variables:**
    Create a `.env` file in the root directory and add your API credentials:
    ```env
-   OPENAI_API_KEY=your_api_key_here
+   OPENROUTER_API_KEY=your_openrouter_api_key_here
    ```
 
 4. **Run the Application:**
