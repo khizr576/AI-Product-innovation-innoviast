@@ -55,6 +55,25 @@ A lightweight, automated web assistant that helps independent developers and stu
 
 ---
 
+## ☁️ Deployment Instructions (Streamlit Community Cloud)
+
+1. Push your code to GitHub:
+   ```bash
+   git add .
+   git commit -m "Configure Streamlit Cloud deployment"
+   git push origin main
+   ```
+2. Go to [Streamlit Community Cloud](https://share.streamlit.io/) and sign in with GitHub.
+3. Click **New app**, select your repository and branch (`main`).
+4. Set **Main file path** to `app.py`.
+5. Under **Advanced settings... -> Secrets**, paste your API credentials:
+   ```toml
+   OPENROUTER_API_KEY = "your_actual_openrouter_api_key"
+   ```
+6. Click **Deploy!**
+
+---
+
 ## 🧪 Validation & Test Suite Summary
 Tested against 10+ diverse web layouts and inputs, evaluating pass/fail criteria for contrast ratios and mobile responsiveness.
 
