@@ -33,8 +33,8 @@ A lightweight, automated web assistant that helps independent developers and stu
 
 1. **Clone the repository:**
    ```bash
-   git clone https://github.com/YourUsername/ProjectName-Innoviast.git
-   cd ProjectName-Innoviast
+   git clone https://github.com/khizr576/AI-Product-innovation-innoviast.git
+   cd AI-Product-innovation-innoviast
    ```
 
 2. **Install dependencies:**
@@ -83,7 +83,7 @@ Tested against 10+ diverse web layouts and inputs, evaluating pass/fail criteria
 ---
 
 ## 🔗 Live Demo & Links
-* **Live Application:** View Deployed App
+* **Live Application:** [Launch UXGuard AI App](https://ai-appuct-innovation-innoviast-qxacwztbxkjopm42me2vfo.streamlit.app/)
 * **Demo Video:** Watch 1-Minute Showcase
 
 ---
