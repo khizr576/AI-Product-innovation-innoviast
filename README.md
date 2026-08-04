@@ -84,7 +84,8 @@ Tested against 10+ diverse web layouts and inputs, evaluating pass/fail criteria
 
 ## 🔗 Live Demo & Links
 * **Live Application:** [Launch UXGuard AI App](https://ai-appuct-innovation-innoviast-qxacwztbxkjopm42me2vfo.streamlit.app/)
-* **Demo Video:** Watch 1-Minute Showcase
+* 
+* **Demo Video:** Watch 1-Minute Showcase https://lnkd.in/p/eiVgjMS4
 
 ---
 
